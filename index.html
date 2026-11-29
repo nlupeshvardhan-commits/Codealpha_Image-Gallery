@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Stories | Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">VISUAL<span>STORIES.</span></a>
+    <span class="top-note">A little gallery of beautiful places</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">CURATED COLLECTION</p>
+      <h1>Moments worth <em>seeing.</em></h1>
+      <p class="sub">Explore a collection of landscapes, architecture and everyday details.</p>
+    </section>
+
+    <nav class="filters" aria-label="Filter images">
+      <button class="filter active" data-filter="all">All photos</button>
+      <button class="filter" data-filter="nature">Nature</button>
+      <button class="filter" data-filter="city">Architecture</button>
+      <button class="filter" data-filter="travel">Travel</button>
+    </nav>
+
+    <section id="gallery" class="gallery" aria-label="Image gallery"></section>
+    <p class="footer-note">Select any photograph to view it in full size.</p>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="closeBtn" aria-label="Close viewer">&times;</button>
+    <button class="nav prev" id="prevBtn" aria-label="Previous image">&#10094;</button>
+    <figure>
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="caption"></figcaption>
+    </figure>
+    <button class="nav next" id="nextBtn" aria-label="Next image">&#10095;</button>
+    <div class="counter" id="counter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
